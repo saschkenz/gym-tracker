@@ -1,9 +1,12 @@
 {
-  "name": "Gym Tracker",
-  "short_name": "GymTracker",
-  "start_url": "./",
-  "scope": "./",
+  "background_color": "#ffffff",
+  "dir": "ltr",
   "display": "standalone",
-  "background_color": "#0B0F14",
-  "theme_color": "#0B0F14"
+  "name": "Gym Tracker",
+  "orientation": "any",
+  "scope": "/gym-tracker",
+  "short_name": "Gym Tracker",
+  "start_url": "/gym-tracker",
+  "theme_color": "#0B0F14",
+  "description": "Trainingstracker für Push, Pull, Beine und Trophäen"
 }
