@@ -9,4 +9,11 @@
   "start_url": "/gym-tracker",
   "theme_color": "#0B0F14",
   "description": "Trainingstracker für Push, Pull, Beine und Trophäen"
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
