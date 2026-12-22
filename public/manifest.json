@@ -4,9 +4,9 @@
   "display": "standalone",
   "name": "Gym Tracker",
   "orientation": "any",
-  "scope": "/gym-tracker",
+  "scope": "/gym-tracker/",
   "short_name": "Gym Tracker",
-  "start_url": "/gym-tracker",
+  "start_url": "/gym-tracker/",
   "theme_color": "#0B0F14",
   "description": "Trainingstracker für Push, Pull, Beine und Trophäen"
   "icons": [
